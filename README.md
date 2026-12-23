@@ -12,10 +12,6 @@
 - статистика и история сессий; роли студент / преподаватель / гость; импорт студентов из Excel;
 - сценарии и ключевые фразы правятся в scenarios.json без пересборки программы.
 
-## Авторы
-- реализация: Ракишев Артём — https://github.com/Rakishev32
-- сценарии диалогов и ключевые фразы: Кольцов Михаил
-
 ## Запуск
 pip install customtkinter sounddevice numpy faster-whisper edge-tts av pyttsx3 openpyxl num2words SpeechRecognition
 python rjd_assist.py
